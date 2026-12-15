@@ -20,6 +20,7 @@ tools:
   web-fetch:
 safe-outputs:
   create-pull-request:
+    title-prefix: "[mona] "
     base-branch: main
     draft: false
     reviewers:
