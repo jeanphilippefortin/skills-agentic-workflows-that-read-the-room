@@ -99,6 +99,7 @@ jobs:
           )"
           test "$workflow_name" = "updategithubinfo"
 
+
       - name: Check workflow uses pull request safe output
         id: check-workflow-safe-output
         continue-on-error: true
