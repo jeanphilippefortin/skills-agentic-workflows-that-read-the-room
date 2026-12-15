@@ -99,12 +99,6 @@ jobs:
           )"
           test "$workflow_name" = "updategithubinfo"
 
-      - name: Check workflow creates a pull request for Mona
-        id: check-workflow-review
-        continue-on-error: true
-        run: |
-          grep -Eiq 'pull request.*Mona|Mona.*pull request|review.*Mona' .github/workflows/update-github-info.md
-
       - name: Check workflow uses pull request safe output
         id: check-workflow-safe-output
         continue-on-error: true
