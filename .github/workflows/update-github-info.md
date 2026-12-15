@@ -15,12 +15,12 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
 safe-outputs:
   create-pull-request:
-    title-prefix: "[mona] "
     base-branch: main
     draft: false
     reviewers:
@@ -33,11 +33,12 @@ safe-outputs:
 
 Read `notes/mona-notes.md` and the current `site/content/github-info.md`. Use the
 web-fetch tool to read both https://github.blog/latest/ and
-https://github.blog/changelog/.
+https://github.blog/changelog/, plus https://awesome-copilot.github.com/workflows/.
 
 Select only recent, useful updates that help developers learn GitHub faster.
 Keep the page short and practical, preserve its existing editorial direction,
-and cite each new fact with a direct link to its GitHub Blog or Changelog source.
+Use the GitHub Blog, GitHub Changelog, and Awesome Copilot workflows as sources,
+and cite each new fact with a direct link to its source.
 Do not add unsupported claims, speculative items, or unrelated content. Edit
 only `site/content/github-info.md`.
 
